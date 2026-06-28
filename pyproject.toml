@@ -1,0 +1,16 @@
+[project]
+name = "public-release"
+version = "1.0.0"
+description = "Data and validation/metrics code associated with the SFBench: The SciFy Scientific Feasibility Benchmark paper."
+readme = "README.md"
+license = "Apache 2.0" #
+requires-python = ">=3.12"
+dependencies = [
+    "krippendorff>=0.8.2",
+    "numpy>=2.4.4",
+    "pandas>=3.0.2",
+    "pydantic>=2.12.5",
+    "scikit-learn>=1.8.0",
+    "scipy>=1.17.1",
+    "tabulate>=0.10.0",
+]
