@@ -93,7 +93,7 @@ Example output:
 ## Citation
 
 ```bibtex
-@article{costello2026sfbenchscifyscientificfeasibility,
+@article{sfbench,
       title={SFBench: The SciFy Scientific Feasibility Benchmark}, 
       author={Cash Costello and James Mayfield and Elsbeth Turcan and Christine Piatko and Christina K. Pikas and Justin Rokisky and Sam Scheck and Chris Ribaudo and Ritwik Bose and Alex Memory},
       year={2026},
