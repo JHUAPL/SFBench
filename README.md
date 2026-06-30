@@ -18,7 +18,7 @@ limitations under the License.
 This dataset was created for the research described in this paper:
 
 
-Author1, Author 2, and Author n, 'SFBench: The SciFy Scientific Feasibility Benchmark' (2026). arXiv preprint <arXiv ID when ready>
+Cash Costello, James Mayfield, Elsbeth Turcan, Christine Piatko, Christina K. Pikas, Justin Rokisky, Sam Scheck, Chris Ribaudo, Ritwik Bose and Alex Memory, 'SFBench: The SciFy Scientific Feasibility Benchmark' (2026). arXiv preprint 2606.29630
 
 In addition to the collection of [claims](problems.jsonl) and associated [gold standard labels](gold-standards.jsonl) referenced in the paper, this project contains tools to [validate](#validation) [assessment outputs](validate.py) and
 calculate [metrics](#metrics).
@@ -93,11 +93,14 @@ Example output:
 ## Citation
 
 ```bibtex
-@article{SFBench2026,
-  title={SFBench: The SciFy Scientific Feasibility Benchmark},
-  author={Author 1 and Author 2 and Author n},
-  journal={arXiv preprint <arXiv ID when ready>},
-  year={2026}
+@article{costello2026sfbenchscifyscientificfeasibility,
+      title={SFBench: The SciFy Scientific Feasibility Benchmark}, 
+      author={Cash Costello and James Mayfield and Elsbeth Turcan and Christine Piatko and Christina K. Pikas and Justin Rokisky and Sam Scheck and Chris Ribaudo and Ritwik Bose and Alex Memory},
+      year={2026},
+      eprint={2606.29630},
+      archivePrefix={arXiv},
+      primaryClass={cs.AI},
+      url={https://arxiv.org/abs/2606.29630},
 }
 ```
 
